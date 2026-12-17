@@ -1,0 +1,19 @@
+[
+  [-0.5,8,"printworks"],
+  [16,23.8,"examine"],
+  [23.8,31,"cabinet"],
+  [31,39,"door"],
+  [39,45,"clock"],
+  [45,52,"pursuit"],
+  [60,75.5,"fracture"],
+  [75.5,97,"metamorph"],
+  [97,104,"lemniscate"],
+  [104,112,"room"],
+  [112,120,"meadow"],
+  [128,135,"cake"],
+  [135,139,"keys"],
+  [142.5,148,"word"],
+  [148,153,"pinned"],
+  [153,158.4,"archive"],
+  [158.4,161,"rosette"]
+]
