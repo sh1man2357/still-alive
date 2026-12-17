@@ -1,9 +1,23 @@
-# Still Alive · 模式标本
-### The Type Specimen
+![Still Alive · 模式标本横版海报，一只蛾的左翼是橙红色的眼斑，右翼由金色齿轮和蓝色翅脉组成](assets/still-alive.jpg)
 
-为《Portal》片尾曲创作的独立动画短片。Jonathan Coulton 词曲，Ellen McLain 演唱。
+<h1 align="center">模式标本 · The Type Specimen</h1>
 
-一只蛾被编成第十九号。仪器量过它的一生，唯独漏掉了离开这件事。
+<p align="center">
+  <strong>一只蛾被编成第十九号。</strong><br>
+  仪器量过它的一生，唯独漏掉了离开这件事。
+</p>
+
+<p align="center">
+  为《Portal》片尾曲《Still Alive》创作的独立动画短片<br>
+  <sub>词曲 Jonathan Coulton　·　演唱 Ellen McLain</sub>
+</p>
+
+<p align="center">
+  <a href="assets/the-type-specimen.jpg">竖版海报</a> ·
+  <a href="NOTES.md">创作手记与分镜</a> ·
+  <a href="#版本与目录">版本目录</a> ·
+  <a href="#重绘">重绘指南</a>
+</p>
 
 ## 版本与目录
 
